@@ -1,0 +1,72 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Handwritten Character Recognition</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Handwritten Character Recognition</h1>
+            <p>Draw a digit or uppercase letter and let AI recognize it!</p>
+        </header>
+
+        <main>
+
+            <div class="drawing-section">
+
+                <h2>Draw Your Character</h2>
+
+                <p class="instruction">
+                    Supports digits (0–9) and uppercase letters (A–Z).
+                </p>
+
+                <canvas id="drawingCanvas" width="280" height="280"></canvas>
+
+                <div class="button-group">
+                    <button id="clearBtn" type="button">Clear</button>
+                    <button id="predictBtn" type="button">Recognize Character</button>
+                </div>
+
+            </div>
+
+            <div class="result-section">
+
+                <h2>Recognition Result</h2>
+
+                <div id="resultSection">
+
+                    <div id="resultCharacter">?</div>
+
+                    <p>
+                        Confidence:
+                        <span id="resultConfidence">0%</span>
+                    </p>
+
+                </div>
+
+                <p id="errorMessage"></p>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Developed as part of the CodeAlpha Machine Learning Internship</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+```

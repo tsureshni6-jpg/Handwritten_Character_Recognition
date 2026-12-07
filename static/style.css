@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.drawing-section,
+.result-section {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    flex: 1;
+    min-width: 280px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.instruction {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+canvas {
+    width: 280px;
+    height: 280px;
+    max-width: 100%;
+    background: black;
+    border: 3px solid #38bdf8;
+    border-radius: 10px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#clearBtn {
+    background: #475569;
+    color: white;
+}
+
+#predictBtn {
+    background: #0ea5e9;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#resultSection {
+    margin-top: 35px;
+}
+
+#resultCharacter {
+    font-size: 100px;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#resultSection p {
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+#resultConfidence {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+#errorMessage {
+    color: #f87171;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 45px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    .drawing-section,
+    .result-section {
+        padding: 20px;
+    }
+}
